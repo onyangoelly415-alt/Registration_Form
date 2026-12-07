@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KISII UNIVERSITY</title>
+    <style>
+        .main-container{
+            display: flex;
+           justify-content: center;
+            padding-bottom: 30px;
+           
+        }
+        img{
+          width: 150px;
+          height: 100px;
+
+         
+        }
+
+        .form-container{
+            width: 800px;
+            padding: 80px;
+            box-shadow: 0 8px 40px rgb(234, 19, 19);
+            border-radius: 20px;
+            background-color: white;
+
+        }
+        h1{
+            display: flex;
+            justify-content: center;
+            font-size: 60px;
+            color: blue;
+            padding-bottom: 30px;
+           
+        }
+        h2{
+            font-size: 40px;
+            color: blue;
+        }
+        p1{
+            font-size: 30px;
+            color: blue;
+        }
+        .form-group{
+            color: rgb(75, 220, 12);
+            margin-bottom: 20px;
+            font-size: 20px;
+        }
+
+        .form-group button{
+            width: 100px;
+            padding: 12px;
+            border-radius: 8px;
+            color: white;
+            background-color: #007bff;
+            font-size: 14px;
+            font-weight: 400;
+            cursor: pointer;
+            margin-bottom: 10px;
+            border: none;
+        }
+       .form-group input{
+        width: 200px;
+        border-radius: 10px;
+        padding: 12px;
+        border: 1px solid;
+       }
+       .form-group select{
+        width: 200px;
+        border-radius: 10px;
+        padding: 12px;
+        border: 1px solid;
+       }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <div class="form-container">
+            <h1>KISII UNIVERSITY</h1>
+            <img src="K.jpg" alt="image">
+            <h2>STUDENT REGISTRATION FORM</h2>
+            <P1>Bachelor Of Information Technology (BIT)</P1>
+            <form action="">
+                <h3>Student Personal Details</h3>
+
+                <div class="form-group">
+                    <label for="full name">Full Name:</label>
+                    <input type="text" id="name" name="name" 
+                    placeholder="Enter name" required>
+                </div>
+                <div class="form-group">
+                    <label for="regno">Reg Number:</label>
+                    <input type="text" id="regno" name="regno"
+                    placeholder="Enter reg-no.">
+                </div>
+                <div class="form-group">
+                    <label for="gender">Gender:</label>
+                    <select name="gender" id="gender">
+                        <option value="">select gender</option>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="dob">D.O.B</label>
+                    <input type="text" id="dob" name="dob" required>
+                </div>
+                <div class="form-group">
+                    <label for="course">Course:</label>
+                    <select name="course" id="course">
+                        <option value="" disabled selected>select course</option>
+                        <option value="IT">Informatiion-Technology</option>
+                        <option value="CS">Computer-Science</option>
+                        <option value="SOEN">Software-Engineering</option>
+                        <option value="IS">Information-Science</option>
+                        <option value="LS">Laboratory-Science</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="year">Year-Of-Study:</label>
+                    <div class="radio-group">
+                       <label><input type="radio" name="year" year1>Year1</label>
+                       <label><input type="radio" name="year" year2>Year2</label>
+                       <label><input type="radio" name="year" year3>Year3</label>
+                       <label><input type="radio" name="year" year4>Year4</label>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Telephone No:</label>
+                    <input type="text" name="phone" id="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="text" id="email" name="email"
+                    placeholder="Enter email" required>
+                </div>
+                <div class="form-group">
+                    <label for="county">County-Of-Resident:</label>
+                    <input type="text" id="county" name="county" required>
+                </div>
+
+                <div class="form-group">
+                    <button type="submit">Register</button>
+                </div>
+            </form>
+            <p>
+                Already have an account?
+                <a href="list.html">login here</a>
+            </p>
+        </div>
+    </div>
+    
+</body>
+</html>
